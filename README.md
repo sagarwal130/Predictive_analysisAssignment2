@@ -74,4 +74,25 @@ flowchart TD
     E --> F[Build Density Histogram]
     F --> G[Define PDF Model]
     G --> H[Fit Model Parameters]
+```
+## Final Results
+
+The learned parameters obtained from the transformed dataset are:
+
+- **Normalization constant (c):** 0.032110  
+- **Precision parameter (λ):** 0.003545  
+- **Location parameter (μ):** 19.876703  
+- **Transformation constant (aᵣ):** 0.1000  
+- **Transformation constant (bᵣ):** 0.9000  
+
+These values are used directly for assignment submission.
+
+---
+
+## Software Requirements
+
+- Python 3.12 or later  
+- Pandas  
+- NumPy  
+- SciPy  
 
